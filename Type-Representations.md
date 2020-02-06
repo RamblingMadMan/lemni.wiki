@@ -83,12 +83,15 @@ struct Array T {
 };
 ```
 
-## `A : B` - Cell A B
+## `A : B : C` - Cell A B
 
 ```
-struct Cell A B {
+struct CellABC {
     A first;
-    B second;
+    struct CellBC {
+        B first;
+        C second;
+    } second;
 };
 ```
 
