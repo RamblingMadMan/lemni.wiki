@@ -83,7 +83,7 @@ struct Array T {
 };
 ```
 
-## `Cell A B`
+## `A : B` - Cell A B
 
 ```
 struct Cell A B {
