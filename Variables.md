@@ -61,7 +61,7 @@ sums(n) =
     i   = 0
 
     while i < n do
-        v = promptInt "Enter an integer: "
+        val = promptInt "Enter an integer: "
         sum <- sum + val // mutate 'sum'
         i   <- i + 1 // mutate 'i' counter
 
