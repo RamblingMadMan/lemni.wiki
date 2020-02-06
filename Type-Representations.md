@@ -119,7 +119,7 @@ struct String{
 
 # Compound types
 
-## `[n]T` - Array T N
+## `[N]T` - Array T
 
 Arrays are represented as the number of elements and a pointer to the first element of the array.
 
