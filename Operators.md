@@ -13,7 +13,7 @@
 | Syntax   | Operation        |
 |----------|------------------|
 | `!a`     | Logical not      |
-| `a || b` | Logical or       |
+| `a \|\| b` | Logical or       |
 | `a && b` | Logical and      |
 | `a < b`  | Less than        |
 | `a > b`  | Greater than     |
