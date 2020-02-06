@@ -54,9 +54,56 @@ struct NatA{
 
 ## `Real`
 
+### Sized
+
 ```
 typedef float Real32;
 typedef double Real64;
+```
+
+### Arbitrary precision
+
+Arbitrary precision reals are a simple wrapper around GNU MPFR.
+
+```
+struct RealA{
+    mpfr_t value;
+};
+
+// Overload of addition, subtraction, multiplication etc.
+```
+
+## `Ratio`
+
+### Sized
+
+```
+struct Ratio32{
+    Int16 num;
+    Nat16 den;
+};
+
+struct Ratio64{
+    Int32 num;
+    Nat32 den;
+};
+
+struct Ratio128{
+    Int64 num;
+    Nat64 den;
+};
+```
+
+### Arbitrary precision
+
+Arbitrary precision rationals are a simple wrapper around GNU MP.
+
+```
+struct RatioA{
+    mpq_t value;
+};
+
+// overload or addition, subtraction, multiplication etc.
 ```
 
 ## `String` (UTF-8 and ASCII)
