@@ -26,6 +26,5 @@
 
 | Syntax  | Operation |
 |---------|-----------|
-| `a : b` | Cons      |
 | `a \| b` | Sum       |
 | `a & b` | Product   |
