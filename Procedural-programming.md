@@ -44,7 +44,7 @@ standGround = true
 while (numBullets > 0) && standGround do
     IO.outln "The invaders are approaching!"
     IO.out "Do you stand your ground and fire? (y/?) "
-    ans = IO.inln
+    ans = IO.inln ()
     if (Chars.toLower ans) == "y" then
         numBullets <- numBullets - 1
         IO.outln "*Bang*"
