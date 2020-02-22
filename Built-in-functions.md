@@ -48,6 +48,14 @@ Reverse the order of elements in `xs`.
 reverse [1, 2, 3, 4, 5] // [5, 4, 3, 2, 1]
 ```
 
+## `reverseList l`
+
+Reverse the order of elements in a list created with `list`.
+
+```
+reverseList (list [1, 2, 3, 4]) // (4, (3, (2, (1, ()))))
+```
+
 # Higher order functions
 
 ## `map f xs`
