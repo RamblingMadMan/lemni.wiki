@@ -130,32 +130,6 @@ struct Array T {
 };
 ```
 
-## `A : B : C` - Cell A B
-
-```
-struct CellABC {
-    A first;
-    struct CellBC {
-        B first;
-        C second;
-    } second;
-};
-```
-
-## `Maybe T`
-
-```
-struct None{};
-
-struct Maybe T {
-    Bool hasValue;
-    union {
-        T value;
-        None none;
-    };
-};
-```
-
 ## `A | B | C` - Sum A B C
 
 Sum types are represented as a tagged union.
