@@ -71,8 +71,7 @@ A linked list:
 (1, (2, (3, (4, ()))))
 ```
 
-> Linked lists can also be constructed using the `list` function
-> `list [1, 2, 3, 4]`
+> Linked lists can also be constructed using the `list` function: `list [1, 2, 3, 4]`
 
 And a binary tree can be represented like so:
 
