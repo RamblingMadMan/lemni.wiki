@@ -10,7 +10,7 @@ head ["yo", "hello", "hey"] // "yo"
 
 ## `tail xs`
 
-Return all elements except the last in `xs`.
+Return all elements except the first in `xs`.
 
 ```
 tail ["yo", "hello", "hey"] // ["hello", "hey"]
@@ -26,7 +26,7 @@ last [0, 2, 4, 6] // 6
 
 ## `init xs`
 
-Return all elements except the first of `xs`.
+Return all elements except the last of `xs`.
 
 ```
 init [0, 2, 4, 6] // [0, 2, 4]
