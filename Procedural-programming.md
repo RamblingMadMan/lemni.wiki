@@ -14,7 +14,7 @@ Where `x` will be an element of the iterable (e.g. array or product) value `xs`.
 Example:
 
 ```
-for i in [99..2] do
+for i in [99..1] do
     iStr = (Conv.to String) i
     jStr = (Conv.to String) (i - 1)
     IO.outln (iStr ++ " bottles of beer on the wall, " ++ iStr " bottles of beer.")
