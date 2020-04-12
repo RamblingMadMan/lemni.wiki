@@ -45,7 +45,7 @@ toInt(s) = (Parse.to Int) s // returns Maybe Int
 
 prompt(msg: String) =
     IO.out msg
-    IO.inln
+    IO.inln ()
 
 promptInt(msg: String) =
     v = prompt msg
