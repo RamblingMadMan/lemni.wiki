@@ -60,7 +60,7 @@ sums(n) =
     sum = 0
     i   = 0
 
-    while i < n do
+    for i in [0..n] do
         val = promptInt "Enter an integer: "
         sum <- sum + val // mutate 'sum'
         i   <- i + 1 // mutate 'i' counter
