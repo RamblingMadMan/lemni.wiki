@@ -58,12 +58,10 @@ promptInt(msg: String) =
 
 sums(n) =
     sum = 0
-    i   = 0
 
-    for i in [0..n] do
+    for i in [1..n] do
         val = promptInt "Enter an integer: "
         sum <- sum + val // mutate 'sum'
-        i   <- i + 1 // mutate 'i' counter
 
     sum
 
